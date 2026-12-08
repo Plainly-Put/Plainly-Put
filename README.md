@@ -20,7 +20,7 @@ Built to run lean on low-spec hardware using automated Python and FFmpeg pipelin
 
 ### Watch & Follow
 - **YouTube:** [@plainlyputvids](https://www.youtube.com/@plainlyputvids)
-- **Facebook:** [@plainlyputvids](facebook.com/profile.php?id=61596990886050)
+- **Facebook:** [@plainlyputvids](https://www.facebook.com/profile.php?id=61596990886050)
 - **Instagram:** [@plainlyputvids](https://www.instagram.com/plainlyputvids)
 
 ---
